@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="Author" content="Hồ Hải Phú">
+    <link rel="stylesheet" type="text/css" href="login.css">
+    <title>SimpleBET</title>
+</head>
+<div class="login">
+    <form action="LoginAction" method="post">
+        <a href="#" class="skip"> Bỏ Qua </a>
+        <a class="close-x" href="menu login.html"> ✕ </a>
+        <audio id="background-music" autoplay loop>
+            <source src="/Audios/nhạc1.mp3" type="audio/mpeg">
+        </audio>
+        <div id="congtacmusic" onclick="toggleMusic()"
+            style="font-size:22px; cursor: pointer; display: inline-block; margin: auto; user-select: none;">🎵</div>
+        <script>
+            function toggleMusic() {
+                var music = document.getElementById("background-music");
+                var btn = document.getElementById("congtacmusic");
+                if (music.paused) {
+                    music.play();
+                    btn.style.textDecoration = "none";
+                    btn.style.opacity = "1";
+                } else {
+                    music.pause();
+                    btn.style.textDecoration = "line-through";
+                    btn.style.opacity = "0.5";
+                }
+            }
+        </script>
+        <table border="2" style="margin-top: 15px;">
+            <tr>
+                <th colspan="2" scope="row"> Đăng Nhập</th>
+            </tr>
+            <tr>
+                <td colspan="2">
+                    <input type="tel" id="phone" name="phone" placeholder="Nhập Số Điện Thoại"
+                        style="width: 30.5em; box-sizing: border-box;" required>
+                </td>
+            </tr>
+            <tr>
+                <td colspan="2">
+                    <input type="password" id="Pass" name="password" placeholder="Mật Khẩu"
+                        style="width: 30.5em; box-sizing: border-box;" required>
+                </td>
+            </tr>
+            <tr>
+                <th colspan="2"> <input type="submit" id="ĐK" value="Đăng Nhập" style="width: 100%;"></th>
+            </tr>
+            <tr>
+                <td colspan="2" style="text-align: center; padding-top: 10px;">
+                    <a href="resetpas.html" style="text-decoration: none;">Quên Mật Khẩu</a>
+                    <span style="color: #ccc; margin: 10px;">|</span>
+                    <a href="register.html" style="text-decoration: none;">Đăng Ký</a>
+                </td>
+            </tr>
+        </table>
+    </form>
+</div>
+</body>
+</html>

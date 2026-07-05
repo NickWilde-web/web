@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="Author" content="Hồ Hải Phú">
+    <link rel="stylesheet" type="text/css" href="menu login.css">
+    <title>SimpleBET</title>
+</head>
+
+<body>
+    <div class="menu">
+        <form action="login.html" method="post">
+            <a href="#" class="skip"> Bỏ Qua </a>
+            <audio id="background-music" autoplay loop>
+                <source src="/Audios/nhạc1.mp3" type="audio/mpeg">
+            </audio>
+            <div id="congtacmusic" onclick="toggleMusic()"
+                style="font-size:22px; cursor: pointer; display: inline-block; margin: auto; user-select: none;">🎵
+            </div>
+            <script>
+                function toggleMusic() {
+                    var music = document.getElementById("background-music");
+                    var btn = document.getElementById("congtacmusic");
+                    if (music.paused) {
+                        music.play();
+                        btn.style.textDecoration = "none";
+                        btn.style.opacity = "1";
+                    } else {
+                        music.pause();
+                        btn.style.textDecoration = "line-through";
+                        btn.style.opacity = "0.5";
+                    }
+                }
+            </script>
+            <table border="2" style="margin-top: 15px;">
+                <tr>
+                    <th colspan="2" scope="row"> SIMPLE BET</th>
+                </tr>
+                <tr>
+                    <td colspan="2">
+                        <a href="register.html"> Đăng Ký</a>
+                    </td>
+                </tr>
+                <tr>
+                    <td colspan="2">
+                        <a href="login.html"> Đăng Nhập</a>
+                    </td>
+                </tr>
+            </table>
+        </form>
+    </div>
+</body>
+
+</html>
